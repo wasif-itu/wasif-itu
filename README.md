@@ -182,16 +182,14 @@ Geospatial analysis of scenic potential and road accessibility in Northern Pakis
 
 ### GitHub Stats
 
-<table>
-<tr>
-<td width="50%">
-  <img src="https://github-readme-stats.vercel.app/api?username=wasif-itu&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="Wasif's GitHub stats" />
-</td>
-<td width="50%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wasif-itu&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top languages" />
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wasif-itu&theme=default" alt="GitHub profile summary" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wasif-itu&theme=default" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wasif-itu&theme=default" alt="GitHub stats" />
+</p>
 
 ---
 
